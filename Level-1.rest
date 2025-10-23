@@ -1,5 +1,2 @@
 # Test
 
-.. code-block:: sh
-
-	pesci --matrix1 sp1_mat.tsv.gz --matrix2 sp2_mat.tsv -clusters1 sp1_cell_id.tsv --clusters2 sp2_cell_id.tsv -g orthologous_pairs.txt
